@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cv>
+  <cv_id>cv-2026-003</cv_id>
+  <contenu_texte>
+Hamza Idrissi
+Ingénieur Data Science & Intelligence Artificielle
+
+CONTACT:
+Email: hamza.idrissi@email.com
+Téléphone: +212 7 11 22 33 44
+Localisation: Marrakech, Maroc
+LinkedIn: linkedin.com/in/hamzaidrissi
+
+EXPÉRIENCE PROFESSIONNELLE:
+
+Lead Data Scientist chez BMCE Bank of Africa (2022-2026, 4 ans)
+- Développement de modèles de Machine Learning pour le scoring crédit et la détection de fraude
+- Analyse de données massives (Big Data) - 5M+ clients
+- Management d'une équipe de 5 data scientists et data engineers
+- Projets: Modèle de churn prediction (90% accuracy), Système de recommandation produits bancaires, Chatbot IA multilingue (AR/FR/EN)
+- Technologies: Python, TensorFlow, PyTorch, Spark, MLflow
+- Déploiement de modèles en production (Kubernetes, Docker)
+- ROI: Réduction de 35% des pertes liées à la fraude
+
+Data Scientist chez inwi (Telecom) (2020-2022, 2 ans)
+- Analyse et visualisation de données clients (8M+ abonnés)
+- Création de dashboards avec Power BI et Tableau
+- Projets: Segmentation clients, Analyse des comportements d'usage, Prédiction du désabonnement
+- Technologies: Python, SQL, Power BI, Tableau, Azure ML
+- Optimisation des campagnes marketing (lift +40%)
+
+Data Analyst & Stagiaire chez Groupe Managem (Mining) (2019-2020, 1 an)
+- Projets de recherche en Deep Learning pour l'exploration minière
+- Analyse de données géologiques et optimisation des processus
+- Technologies: Python, scikit-learn, Pandas, NumPy
+
+FORMATION:
+
+Ingénieur d'État en Data Science & Big Data - INSEA (Institut National de Statistique et d'Économie Appliquée) Rabat (2016-2019)
+Formation d'excellence en statistiques, mathématiques appliquées et informatique décisionnelle
+Projet de fin d'études: "Système de détection de fraude bancaire par Deep Learning" - Mention Excellent
+
+Classes Préparatoires MPSI/MP* - Lycée Mohammed V Casablanca (2014-2016)
+Mention Très Bien - Classé dans le top 5% national
+
+COMPÉTENCES TECHNIQUES:
+
+Machine Learning & Intelligence Artificielle:
+- TensorFlow (expert)
+- PyTorch (expert)
+- scikit-learn (expert)
+- Keras (expert)
+- XGBoost, LightGBM (avancé)
+- Hugging Face Transformers (avancé)
+- MLflow, Kubeflow (avancé)
+
+Langages de programmation:
+- Python (expert) - 7+ ans
+- R (avancé) - 5+ ans
+- SQL (expert) - 6+ ans
+- Scala (intermédiaire)
+- Java (intermédiaire)
+
+Big Data & Cloud:
+- Apache Spark (expert)
+- Hadoop (avancé)
+- Kafka (avancé)
+- Databricks (avancé)
+- AWS (SageMaker, EC2, S3, Lambda)
+- GCP (BigQuery, Vertex AI, AI Platform)
+- Azure (ML Studio, Synapse Analytics)
+
+Visualisation & BI:
+- Power BI (expert)
+- Tableau (avancé)
+- Matplotlib, Seaborn (expert)
+- Plotly, Dash (avancé)
+- Looker Studio (avancé)
+
+DevOps & MLOps:
+- Docker (avancé)
+- Kubernetes (avancé)
+- Git, GitLab CI/CD (avancé)
+- Airflow (avancé)
+- DVC (Data Version Control)
+
+LANGUES:
+- Arabe: Natif
+- Français: Natif (C2)
+- Anglais: C2 (TOEFL iBT: 112/120)
+- Espagnol: B1 (intermédiaire)
+- Tamazight (Berbère): Notions
+
+CERTIFICATIONS:
+- TensorFlow Developer Certificate (2025)
+- AWS Machine Learning Specialty (2024)
+- Google Cloud Professional Data Engineer (2024)
+- Microsoft Azure AI Engineer Associate (2023)
+- Databricks Certified Data Engineer Associate (2023)
+
+PUBLICATIONS & RECONNAISSANCES:
+- 3 papers en conférence internationale (NeurIPS 2024, ICML 2023, KDD 2022)
+- Contributeur Kaggle (Grandmaster - Top 0.1%)
+- Speaker à AI Morocco Summit 2025
+- Co-auteur du livre "Machine Learning appliqué à la finance en Afrique"
+
+PROJETS OPEN SOURCE:
+- Contributeur au projet Apache Spark
+- Créateur de "darija-nlp" - Bibliothèque NLP pour le dialecte marocain (1200+ stars GitHub)
+- Mainteneur de projets ML sur GitHub (2000+ contributions)
+
+COMPÉTENCES TRANSVERSALES:
+- Leadership technique et management d'équipe
+- Communication de résultats techniques à des non-experts
+- Gestion de projets Data Science end-to-end
+- Mentorat et formation (formateur à l'INSEA)
+
+ENGAGEMENTS:
+- Co-fondateur de "Morocco AI Community" (3000+ membres)
+- Mentor pour étudiants en Data Science
+- Juge pour compétitions Kaggle et hackathons
+- Intervenant dans les écoles d'ingénieurs (INSEA, ENSIAS, EMSI)
+
+CENTRES D'INTÉRÊT:
+- Recherche en IA et NLP pour les langues africaines
+- Participation aux conférences internationales (NeurIPS, ICML, ICLR)
+- Randonnée dans l'Atlas
+- Échecs et jeux de stratégie
+- Lecture sur les avancées en IA
+  </contenu_texte>
+  <metadonnees>
+    <nom_fichier>cv_hamza_idrissi.pdf</nom_fichier>
+    <format_original>application/pdf</format_original>
+    <date_collecte>2026-02-10T12:00:00Z</date_collecte>
+    <source>linkedin</source>
+    <tags_initiaux>data science, machine learning, ia, big data, maroc</tags_initiaux>
+    <langue_detectee>fr</langue_detectee>
+  </metadonnees>
+  <sections_detectees>
+    <informations_personnelles>Hamza Idrissi, hamza.idrissi@email.com, +212 7 11 22 33 44, Marrakech, Maroc</informations_personnelles>
+    <experiences>Lead Data Scientist chez BMCE Bank of Africa (2022-2026), Data Scientist chez inwi Telecom (2020-2022), Data Analyst chez Groupe Managem (2019-2020)</experiences>
+    <formations>Ingénieur d'État Data Science & Big Data, INSEA Rabat (2016-2019), Classes Préparatoires MPSI/MP*, Lycée Mohammed V Casablanca (2014-2016)</formations>
+    <competences>Python (expert), TensorFlow (expert), PyTorch (expert), Spark (expert), AWS, GCP, Azure, Power BI (expert), MLOps, Docker, Kubernetes</competences>
+  </sections_detectees>
+  <statut>pret_pour_parsing</statut>
+</cv>
